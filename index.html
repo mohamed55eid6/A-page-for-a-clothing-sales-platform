@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>sessin:4</title>
+</head>
+<body>
+
+   
+
+
+      <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">SHOP.CO</div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">OnSale</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Brand</a></li>
+                    </ul>
+                </nav>
+                <div class="search-bar">
+                    <input type="text" placeholder="البحث...">
+                    <span>🔍</span>
+                </div>
+                <div class="icons">
+                    <div class="icon">❤️</div> <!-- مفضلات -->
+                    <div class="icon">🛒</div> <!-- سلة تسوق -->
+                    <div class="icon">👤</div> <!-- ملف شخصي -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- شريط علوي -->
+    <div class="container">
+        <div class="top-bar">
+            <div>
+                <div class="breadcrumb">Home > Casual</div>
+                <h1 class="page-title">Casual</h1>
+            </div>
+            <div>
+                <span class="product-count">Showing 1-10 of 100 Products Sort by:</span>
+                <select class="sort-dropdown">
+                   <option selected >  Most Popular</option>
+                    <option>الأحدث</option>
+                    <option>الأقل سعرًا</option>
+                    <option>الأعلى سعرًا</option>
+                   
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- تخطيط رئيسي -->
+    <div class="container">
+        <div class="main-layout">
+            <!-- شريط جانبي أيسر -->
+            <aside class="sidebar">
+                <div class="filter-group">
+                    <h3 class="filter-title">Filters</h3>
+                    <br>
+                    <hr>
+                    <ul class="categories">
+                        <li><a href="#">T-shirts</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Shirts</a></li>
+                        <li><a href="#">Hoodie</a></li>
+                        <li><a href="#">Jeans</a></li>
+                    </ul>
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title">Price</h3>
+                    <input type="range" class="price-slider" min="0" max="500" value="100">
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title">Colors</h3>
+                    <div class="color-samples">
+                        <div class="color-sample" style="background-color: #ff0000;"></div>
+                        <div class="color-sample" style="background-color: #00ff00;"></div>
+                        <div class="color-sample" style="background-color: #0000ff;"></div>
+                        <div class="color-sample" style="background-color: #ffff00;"></div>
+                        <div class="color-sample" style="background-color: #000000;"></div>
+                        <!-- أضف المزيد حسب الحاجة -->
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title">Size</h3>
+                    <div class="sizes">
+                        <div class="size-option">S</div>
+                        <div class="size-option">M</div>
+                        <div class="size-option">L</div>
+                        <div class="size-option">XL</div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title"> Dress Style</h3>
+                    <select class="sort-dropdown" style="width: 100%;">
+                        <option>Casual</option>
+                        <option>Formal</option>
+                        <option>Party</option>
+                        <option>Gym</option>
+                    </select>
+                </div>
+                <button class="apply-filter"> Apply Filter</button>
+            </aside>
+
+            <!-- شبكة المنتجات -->
+            <main class="product-grid">
+                <!-- مثال على منتج واحد، كرر حسب الحاجة -->
+                <div class="product-card">
+                    <img src="./imag/1.pnp.png" alt="منتج" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">تيشيرت كاجوال</h4>
+                        <div class="product-price">$50 <span class="old-price">$70</span></div>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="reviews">(120 مراجعة)</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- كرر المنتجات هنا -->
+                <div class="product-card">
+                    <img src="./imag/2.pnp.png" alt="منتج" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">قميص أنيق</h4>
+                        <div class="product-price">$80</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="reviews">(95 مراجعة)</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
